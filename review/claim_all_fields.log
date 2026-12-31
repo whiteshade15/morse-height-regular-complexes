@@ -1,0 +1,6 @@
+p=2 m=15 height<=2: NO | bases R 114688, large triangular blocks in B 1104683328, in B^-1 0, nodes 1705451904, 49.85s
+  two-round witness: round-1 rows b1 a2 a3 a4 b5 a8 b10 a13 cols 0 2 3 6 7 9 12 14; round-2 rows a1 b6 a7 a9 b11 a12 a14
+p=3 m=15 height<=2: YES | bases R 793, large triangular blocks in B 7083437, in B^-1 0, nodes 10708373, 0.29s
+p=5 m=15 height<=2: NO | bases R 114688, large triangular blocks in B 1104683328, in B^-1 0, nodes 1698800512, 45.81s
+p=7 m=15 height<=2: NO | bases R 114688, large triangular blocks in B 1104683328, in B^-1 0, nodes 1698513280, 45.26s
+p=1000003 m=15 height<=2: NO | bases R 114688, large triangular blocks in B 1104683328, in B^-1 0, nodes 1698513280, 46.21s

@@ -1,0 +1,7 @@
+rank D_2 over F_2 = 15  dd=0: True
+trial 1
+round 1 (7 pairs): (b11,D2) (b5,D3) (b10,D13) (b12,D12) (b1,D14) (a7,D1) (a4,D8)
+round 2 (5 pairs): (a11,D10) (a13,D4) (a3,D11) (b14,D5) (a6,D0)
+round 3 (16 pairs): (a9,D7) (a2,D6) (a8,D9) (v1,a1) (v13,a14) (v2,b2) (v3,b3) (v4,b4) (v5,a5) (v6,b6) (v7,b7) (v8,b8) (v9,b9) (v10,a10) (v12,b13) (v11,a12)
+final complex boundaryless; critical cells: [('v', 0)]
+edges a_i,b_i numbered 1..14, polygons D0..D14, v0..v13

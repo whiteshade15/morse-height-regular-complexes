@@ -1,0 +1,39 @@
+Lemma 1 F_2 r=1: max count/bound 0.500
+Lemma 1 F_2 r=2: max count/bound 0.250
+Lemma 1 F_2 r=3: max count/bound 0.125
+Lemma 1 F_2 r=4: max count/bound 0.062
+Lemma 1 F_3 r=1: max count/bound 0.500
+Lemma 1 F_3 r=2: max count/bound 0.250
+Lemma 1 F_3 r=3: max count/bound 0.133
+Lemma 1 F_3 r=4: max count/bound 0.076
+Lemma 1 F_5 r=1: max count/bound 0.500
+Lemma 1 F_5 r=2: max count/bound 0.250
+Lemma 1 F_5 r=3: max count/bound 0.133
+Lemma 1 F_Q r=1: max count/bound 0.500
+Lemma 1 F_Q r=2: max count/bound 0.250
+Lemma 1 F_Q r=3: max count/bound 0.133
+Lemma 2 N=2 F_2: 56 selections, max count/bound 0.250
+Lemma 2 N=2 F_3: 56 selections, max count/bound 0.250
+Lemma 2 N=2 F_Q: 56 selections, max count/bound 0.250
+Lemma 2 N=3 F_2: 918 selections, max count/bound 0.250
+Lemma 2 N=3 F_3: 918 selections, max count/bound 0.250
+Lemma 2 N=3 F_Q: 918 selections, max count/bound 0.250
+two full pairs {a_i,b_i} always singular: ok (char 2,3,0)
+Lemma 3 N=2 F_2: 4 <= 32
+Lemma 3 N=2 F_3: 4 <= 32
+Lemma 3 N=2 F_Q: 4 <= 32
+Lemma 3 N=3 F_2: 8 <= 861
+Lemma 3 N=3 F_3: 8 <= 861
+Lemma 3 N=3 F_Q: 8 <= 861
+Lemma 3 N=4 F_2: 1696 <= 65536
+Theorem A union bound >=1 for N in [] ... (empty = none) ; first N with h>=1: 100
+N=40 paper form: 7.450580596923828e-08
+  N=50: argument really gives height > 0 (stated floor: 0), cells 200
+  N=75: argument really gives height > 0 (stated floor: 0), cells 300
+  N=100: argument really gives height > 1 (stated floor: 1), cells 400
+  N=150: argument really gives height > 1 (stated floor: 1), cells 600
+  N=200: argument really gives height > 1 (stated floor: 1), cells 800
+  N=500: argument really gives height > 4 (stated floor: 3), cells 2000
+  N=1000: argument really gives height > 7 (stated floor: 7), cells 4000
+Lemma 5 executed: case 1 498 times, case 2 222 times; bound max(1,g) always met
+DONE
