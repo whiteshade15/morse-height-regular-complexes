@@ -19,7 +19,7 @@ The *Morse height* of a complex is the least number of successive discrete gradi
 That the height is unbounded over each fixed finite field, with a lower bound of order n / log n for general (non-regular) complexes, was posted on 29 December 2026 in [blakestone-x/math](https://github.com/blakestone-x/math). That text leaves open the regular case and the matching upper bound. For infinite fields, unbounded height of general complexes is in the paper itself. We searched arXiv, OpenAlex, GitHub and the web on 30 December 2026 and found nothing on the two points above; Zenodo could not be searched.
 
 ## Limits
-- "Regular" means regular CW complex. The 2-cells here are long polygons. **Whether a simplicial complex can have Morse height greater than two is not settled here**; the experiment in the paper was on triangulations.
+- "Regular" means regular CW complex. The 2-cells here are long polygons. **Whether a simplicial complex can have Morse height greater than two is not settled here**; the experiment in the paper was on triangulations. Added on 31 December 2026: a later text, [morse-height-simplicial-complexes](https://github.com/whiteshade15/morse-height-simplicial-complexes), proves that it can, with unbounded height (existence only).
 - Result 1 is an existence proof by counting. The bound exceeds 2 only from 912 cells on.
 - The lower half of result 2 rests on an exhaustive computer search.
 - The constants in the lower and upper bounds are far apart.
