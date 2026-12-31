@@ -25,10 +25,15 @@ cells, "What is the maximum height for a specific field, e.g. F_2?" (without a b
 The constants are far apart: about 1/(48 log_2 n) here for regular complexes, 1/(8 log_q n) from the prior work below
 for general ones, against 1/log_q n.
 
-Prior work: that the height is unbounded over each fixed finite field, with the lower bound n/(4 log_q n) for n x n
-random invertible matrices (non-regular complexes), is in github.com/blakestone-x/math (29 Dec 2026); that text
-states that it leaves open the regular question and the matching upper bound. The counting idea of Section 2 is the
-same as theirs in its general form. New here: the regular construction, uniformity over all fields, and Theorem B.
+Prior work: for infinite fields, unbounded height of general complexes follows from [FMS, Section 5]. Over each fixed
+finite field it is proved in "Unbounded discrete Morse height over every fixed finite field" (29 Dec 2026),
+https://github.com/blakestone-x/math/tree/main/Topology/Furmanek-Mazur-SorianoTrigueros-FixedField-MorseHeight-Unbounded-20261229,
+with the lower bound (1-o(1)) n/(4 log_q n) for n x n invertible matrices (non-regular complexes); that text states that
+it leaves open the regular question and the matching upper bound. Section 1 below (a gradient is a triangular pivot
+block; h rounds give orders of rows and columns and a composition) corresponds to its Lemmas 1 and 2, and the counting
+of Section 2 (union bound over orders and compositions, Cauchy-Schwarz) is the same as its counting in general form.
+New here: the regular construction, the count for 0/1 matrices over any field, uniformity over all fields, Theorem B
+and the example of Section 4.
 
 ## 1. Gradients are triangular blocks
 
